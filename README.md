@@ -65,6 +65,9 @@ B.Tech - Artificial Intelligence and Data Science
 ## 🎯 Project Objective
 
 To demonstrate Java Servlet programming, session management and web application development.
+## 📸 Project Output
+
+[View Project Output (PDF)](Project-Output.pdf)
 
 ---
 
